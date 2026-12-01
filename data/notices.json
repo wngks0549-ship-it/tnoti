@@ -1,5 +1,169 @@
 [
   {
+    "article_id": 155225,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155225/artclView.do",
+    "board_no": 16311,
+    "title": "[배곧라온초등학교] 26-2학기 동계방학 교외 국가근로장학생 모집 공고",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-01",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-01T02:39:09.879Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155224,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155224/artclView.do",
+    "board_no": 16310,
+    "title": "2027-1학기 생활관생 우선 선발 신청 안내(12.7~12.17)",
+    "author_dept": "학생생활복지센터",
+    "posted_at": "2026-12-01",
+    "deadline": "2026-12-17",
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-01T02:39:09.879Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155209,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155209/artclView.do",
+    "board_no": 16309,
+    "title": "[미래차공학교육혁신센터] [\"졸업예정자\" 대상] 청년도약 인재양성 취업지",
+    "author_dept": "미래차공학교육혁신센터",
+    "posted_at": "2026-12-01",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "졸업",
+      "취업"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "졸업",
+          "field": "title",
+          "keyword": "졸업"
+        },
+        {
+          "category": "취업",
+          "field": "title",
+          "keyword": "취업"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-01T02:39:09.879Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155208,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155208/artclView.do",
+    "board_no": 16308,
+    "title": "「제5기 공정병역 국민모니터단」모집",
+    "author_dept": "강지영",
+    "posted_at": "2026-12-01",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-01T02:39:09.879Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155207,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155207/artclView.do",
+    "board_no": 16307,
+    "title": "[연장실시] ★마지막 참여기회★ 통합진단 참여하고 경품 받자!(전원증정)",
+    "author_dept": "IR센터",
+    "posted_at": "2026-12-01",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-01T02:39:09.879Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155205,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155205/artclView.do",
+    "board_no": 16306,
+    "title": "2027년 차량소프트웨어엔지니어링 전문가 시험 원서접수 안내",
+    "author_dept": "미래차공학교육혁신센터",
+    "posted_at": "2026-12-01",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-01T02:39:09.879Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155200,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155200/artclView.do",
+    "board_no": 16305,
+    "title": "생활관 RC 간식 행사 (12.04 금 09:30 ~ )",
+    "author_dept": "생활관",
+    "posted_at": "2026-12-01",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-01T02:39:09.879Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155187,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155187/artclView.do",
     "board_no": 16304,
@@ -81,7 +245,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-11-30T02:30:42.899Z",
     "modified_at": null
   },
@@ -101,7 +265,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-11-30T02:30:42.899Z",
     "modified_at": null
   },
@@ -127,7 +291,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-11-27T18:10:33.511Z",
     "modified_at": null
   },
@@ -153,7 +317,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-11-27T08:08:02.450Z",
     "modified_at": null
   },
@@ -173,7 +337,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-11-27T08:08:02.450Z",
     "modified_at": null
   },
@@ -193,7 +357,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-11-26T15:37:13.700Z",
     "modified_at": null
   },
@@ -213,7 +377,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-11-26T15:37:13.700Z",
     "modified_at": null
   },
