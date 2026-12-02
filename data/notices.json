@@ -1,8 +1,241 @@
 [
   {
+    "article_id": 155276,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155276/artclView.do",
+    "board_no": 16322,
+    "title": "🚀 2026 AI 창업·드론 아이디어 경진대회 개최 및 관람 안내",
+    "author_dept": "창업교육센터",
+    "posted_at": "2026-12-02",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "창업"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "창업",
+          "field": "title",
+          "keyword": "창업"
+        },
+        {
+          "category": "창업",
+          "field": "author_dept",
+          "keyword": "창업"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-02T15:59:36.170Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155272,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155272/artclView.do",
+    "board_no": 16321,
+    "title": "[현장실습지원센터] '26-겨울학기 TU인턴십(현장실습) 참여 기업 안내(12.",
+    "author_dept": "현장실습지원센터",
+    "posted_at": "2026-12-02",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "취업"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "취업",
+          "field": "title",
+          "keyword": "인턴"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-02T15:59:36.170Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155271,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155271/artclView.do",
+    "board_no": 16320,
+    "title": "교내 주차 정기권 신청서 양식 안내",
+    "author_dept": "시설관리팀",
+    "posted_at": "2026-12-02",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-02T15:59:36.170Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155269,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155269/artclView.do",
+    "board_no": 16319,
+    "title": "[2026 오산 e스포츠 페스타 개최에 따른 참가자 모집 안내]",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-02",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-02T15:59:36.170Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155263,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155263/artclView.do",
+    "board_no": 16318,
+    "title": "[K-하이테크플랫폼] 국가근로장학생 모집 안내(2026년도 동계방학)",
+    "author_dept": "K-하이테크플랫폼",
+    "posted_at": "2026-12-02",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-02T15:59:36.170Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155257,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155257/artclView.do",
+    "board_no": 16317,
+    "title": "2026학년도 2학기 기말고사 부정행위 관련 유의사항 안내",
+    "author_dept": "학사운영팀_성적졸업",
+    "posted_at": "2026-12-02",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-02T15:59:36.170Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155254,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155254/artclView.do",
+    "board_no": 16316,
+    "title": "[교육기획팀] 'TU ESG아이디어톤' 수상자 안내",
+    "author_dept": "교육기획팀",
+    "posted_at": "2026-12-02",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-02T15:59:36.170Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155248,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155248/artclView.do",
+    "board_no": 16315,
+    "title": "[대은] 26-2학기 동계방학 교외 국가근로장학생 모집 안내",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-02",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-02T15:59:36.170Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155245,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155245/artclView.do",
+    "board_no": 16314,
+    "title": "[총무팀] 2026학년도 동계방학 국가근로장학생 모집 안내",
+    "author_dept": "총무팀",
+    "posted_at": "2026-12-02",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-02T15:59:36.170Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155239,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155239/artclView.do",
-    "board_no": 16314,
+    "board_no": 16313,
     "title": "11월 모범층 상점 부과 안내",
     "author_dept": "생활관",
     "posted_at": "2026-12-01",
@@ -35,7 +268,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T19:55:52.404Z",
     "modified_at": null
   },
@@ -55,7 +288,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T19:55:52.404Z",
     "modified_at": null
   },
@@ -87,7 +320,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T02:39:09.879Z",
     "modified_at": null
   },
@@ -107,7 +340,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T02:39:09.879Z",
     "modified_at": null
   },
@@ -139,7 +372,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T02:39:09.879Z",
     "modified_at": null
   },
@@ -159,7 +392,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T02:39:09.879Z",
     "modified_at": null
   },
@@ -179,7 +412,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T02:39:09.879Z",
     "modified_at": null
   },
@@ -199,7 +432,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T02:39:09.879Z",
     "modified_at": "2026-12-01T19:55:52.404Z"
   },
@@ -219,7 +452,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T02:39:09.879Z",
     "modified_at": null
   },
