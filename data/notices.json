@@ -1,5 +1,37 @@
 [
   {
+    "article_id": 155277,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155277/artclView.do",
+    "board_no": 16323,
+    "title": "[안산고용복지센터] 26-2학기 교외 국가근로장학생 모집 안내",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-03",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-03T18:00:40.674Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155276,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155276/artclView.do",
     "board_no": 16322,
@@ -248,7 +280,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-01T19:55:52.404Z",
     "modified_at": null
   },
