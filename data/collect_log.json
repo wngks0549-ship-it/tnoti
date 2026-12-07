@@ -338,5 +338,15 @@
     "modified_count": 0,
     "deleted_count": 0,
     "fail_reason": null
+  },
+  {
+    "run_at": "2026-12-07T15:07:57.970Z",
+    "run_type": "new",
+    "target_url": "https://tukorea.ac.kr/tukorea/7607/subview.do",
+    "status": "success",
+    "new_count": 2,
+    "modified_count": 0,
+    "deleted_count": 0,
+    "fail_reason": null
   }
 ]

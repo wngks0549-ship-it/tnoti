@@ -1,5 +1,69 @@
 [
   {
+    "article_id": 155364,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155364/artclView.do",
+    "board_no": 16332,
+    "title": "[교양·전공설계센터] 동계방학 국가근로장학생 모집 안내",
+    "author_dept": "교양전공설계센터",
+    "posted_at": "2026-12-07",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-07T15:07:57.970Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155359,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155359/artclView.do",
+    "board_no": 16331,
+    "title": "[총무팀] 2026학년도 동계방학 국가근로장학생 모집 안내",
+    "author_dept": "총무팀",
+    "posted_at": "2026-12-07",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-07T15:07:57.970Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155349,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155349/artclView.do",
     "board_no": 16330,
@@ -204,7 +268,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-02T15:59:36.170Z",
     "modified_at": null
   },
@@ -230,7 +294,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-02T15:59:36.170Z",
     "modified_at": null
   },
