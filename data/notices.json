@@ -1,5 +1,31 @@
 [
   {
+    "article_id": 155388,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155388/artclView.do",
+    "board_no": 16333,
+    "title": "2026학년도 2학기 국가장학금2유형 선발 기준 안내(지급 안내는 별도 예정임)",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-08",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-08T04:21:58.117Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155364,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155364/artclView.do",
     "board_no": 16332,
@@ -237,7 +263,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-03T18:00:40.674Z",
     "modified_at": null
   },
