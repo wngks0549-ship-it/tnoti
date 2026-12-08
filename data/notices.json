@@ -1,5 +1,45 @@
 [
   {
+    "article_id": 155415,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155415/artclView.do",
+    "board_no": 16335,
+    "title": "[2027년 시립청소년미디어센터 미디어동아리 모집 안내 ]",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-08",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-08T15:47:49.115Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155411,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155411/artclView.do",
+    "board_no": 16334,
+    "title": "[학사운영팀] 2026학년도 2학기 성적 이의신청 안내(~12.30.(수) 10:00)",
+    "author_dept": "학사운영팀_성적졸업",
+    "posted_at": "2026-12-08",
+    "deadline": "2026-12-30",
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-08T15:47:49.115Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155388,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155388/artclView.do",
     "board_no": 16333,
@@ -205,7 +245,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-04T09:38:42.941Z",
     "modified_at": null
   },
@@ -231,7 +271,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-04T09:38:42.941Z",
     "modified_at": null
   },
