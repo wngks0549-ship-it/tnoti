@@ -1,5 +1,25 @@
 [
   {
+    "article_id": 155419,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155419/artclView.do",
+    "board_no": 16336,
+    "title": "[정보처] 2026년도 정보처 IT서비스 만족도 조사",
+    "author_dept": "AI정보전략센터",
+    "posted_at": "2026-12-09",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-09T01:28:49.104Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155415,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155415/artclView.do",
     "board_no": 16335,
@@ -225,7 +245,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-07T04:05:45.093Z",
     "modified_at": null
   },
