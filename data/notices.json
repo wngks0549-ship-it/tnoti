@@ -1,5 +1,65 @@
 [
   {
+    "article_id": 155447,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155447/artclView.do",
+    "board_no": 16345,
+    "title": "[학사경고자 대상] 2026년 동계 동기향상 집단상담 프로그램(고백 프로그램)",
+    "author_dept": "학생상담센터",
+    "posted_at": "2026-12-10",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-10T04:34:22.664Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155436,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155436/artclView.do",
+    "board_no": 16344,
+    "title": "제2생활관 엘리베이터 정기점검 안내 (12.29)",
+    "author_dept": "생활관",
+    "posted_at": "2026-12-10",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-10T04:34:22.664Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155435,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155435/artclView.do",
+    "board_no": 16343,
+    "title": "TIP 엘리베이터 정기점검 안내 (12.15)",
+    "author_dept": "생활관",
+    "posted_at": "2026-12-10",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-10T04:34:22.664Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155429,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155429/artclView.do",
     "board_no": 16342,
@@ -173,7 +233,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-08T15:47:49.115Z",
     "modified_at": null
   },
@@ -193,7 +253,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-08T15:47:49.115Z",
     "modified_at": null
   },
@@ -219,7 +279,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-08T04:21:58.117Z",
     "modified_at": null
   },
