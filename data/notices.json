@@ -1,5 +1,25 @@
 [
   {
+    "article_id": 155455,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155455/artclView.do",
+    "board_no": 16346,
+    "title": "2027년도 경기11거점 사회통합프로그램 강사모집 공고(한국공대 산학협력단)",
+    "author_dept": "경기11거점 한국공학대학교 산학협력단",
+    "posted_at": "2026-12-10",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-10T20:11:07.552Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155447,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155447/artclView.do",
     "board_no": 16345,
@@ -213,7 +233,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-09T01:28:49.104Z",
     "modified_at": null
   },
