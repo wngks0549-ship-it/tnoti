@@ -1,5 +1,214 @@
 [
   {
+    "article_id": 155496,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155496/artclView.do",
+    "board_no": 16355,
+    "title": "[창업교육센터]2026 실리콘밸리 테커(Techeer) 동계 소프트웨어 부트캠프",
+    "author_dept": "창업교육센터",
+    "posted_at": "2026-12-11",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "창업"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "창업",
+          "field": "title",
+          "keyword": "창업"
+        },
+        {
+          "category": "창업",
+          "field": "author_dept",
+          "keyword": "창업"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-11T10:23:26.382Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155494,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155494/artclView.do",
+    "board_no": 16354,
+    "title": "2026학년도 2학기 국가장학금2유형 지급 안내",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-11",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-11T10:23:26.382Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155491,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155491/artclView.do",
+    "board_no": 16353,
+    "title": "[시흥시 배곧2유스센터] 2026-2학기 동계방학 국가근로장학생 모집 안내",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-11",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-11T10:23:26.382Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155486,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155486/artclView.do",
+    "board_no": 16352,
+    "title": "★추가모집(12.16)★[커뮤니케이션교육센터] 2026 동계방학 집중영어캠프(반일반) 안내",
+    "author_dept": "커뮤니케이션교육센터",
+    "posted_at": "2026-12-11",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-11T10:23:26.382Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155483,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155483/artclView.do",
+    "board_no": 16351,
+    "title": "[정보처] 2026년도 정보처 IT서비스 만족도 조사",
+    "author_dept": "AI정보전략센터",
+    "posted_at": "2026-12-11",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-11T10:23:26.382Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155479,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155479/artclView.do",
+    "board_no": 16350,
+    "title": "2026학년도 교내 6차 어학자격시험(01.08) 안내",
+    "author_dept": "커뮤니케이션교육센터",
+    "posted_at": "2026-12-11",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-11T10:23:26.382Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155471,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155471/artclView.do",
+    "board_no": 16349,
+    "title": "[교수학습개발센터] 📢 2026학년도 학습역량 강화 프로그램 참여후기 공모전 안내",
+    "author_dept": "교수학습개발센터",
+    "posted_at": "2026-12-11",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-11T10:23:26.382Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155470,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155470/artclView.do",
+    "board_no": 16348,
+    "title": "[IR센터] 2026 교육성과 통합진단 기념품 당첨자 발표 및 수령 안내",
+    "author_dept": "IR센터",
+    "posted_at": "2026-12-11",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-11T10:23:26.382Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155468,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155468/artclView.do",
+    "board_no": 16347,
+    "title": "[교수학습개발센터] 2026-동계학기 K-MOOC 공개강의 수강 안내",
+    "author_dept": "교수학습개발센터",
+    "posted_at": "2026-12-11",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-11T10:23:26.382Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155455,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155455/artclView.do",
     "board_no": 16346,
@@ -35,7 +244,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-10T04:34:22.664Z",
     "modified_at": null
   },
@@ -55,7 +264,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-10T04:34:22.664Z",
     "modified_at": null
   },
@@ -75,7 +284,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-10T04:34:22.664Z",
     "modified_at": null
   },
@@ -101,7 +310,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-09T13:32:40.466Z",
     "modified_at": null
   },
@@ -133,7 +342,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-09T13:32:40.466Z",
     "modified_at": null
   },
@@ -153,7 +362,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-09T13:32:40.466Z",
     "modified_at": null
   },
@@ -173,7 +382,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-09T13:32:40.466Z",
     "modified_at": null
   },
@@ -193,7 +402,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-09T13:32:40.466Z",
     "modified_at": null
   },
@@ -213,7 +422,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-09T13:32:40.466Z",
     "modified_at": null
   },
