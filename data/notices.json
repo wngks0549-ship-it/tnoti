@@ -1,5 +1,217 @@
 [
   {
+    "article_id": 155526,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155526/artclView.do",
+    "board_no": 16366,
+    "title": "[AI교육협력센터] 2026학년도 동계학기 프로그래밍기초역량강화 비교과프로그램 안내",
+    "author_dept": "AI교육협력센터",
+    "posted_at": "2026-12-14",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "비교과"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "비교과",
+          "field": "title",
+          "keyword": "비교과"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155523,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155523/artclView.do",
+    "board_no": 16365,
+    "title": "2027학년도 1학기 생활조교 모집 안내 ( ~12.23 수)",
+    "author_dept": "생활관",
+    "posted_at": "2026-12-14",
+    "deadline": "2026-12-23",
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155520,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155520/artclView.do",
+    "board_no": 16364,
+    "title": "2026 겨울학기 생활관 퇴관호실 정비기간 및 연휴기간 복지매장 운영 안내(12.24~`2",
+    "author_dept": "학생생활복지센터",
+    "posted_at": "2026-12-14",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155519,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155519/artclView.do",
+    "board_no": 16363,
+    "title": "[학생생활복지센터] 2026 겨울학기 생활관 퇴관호실 정비기간 및 연휴기간 복지매장 운영",
+    "author_dept": "학생생활복지센터",
+    "posted_at": "2026-12-14",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155517,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155517/artclView.do",
+    "board_no": 16362,
+    "title": "2027학년도 교내 장학금 변경 안내(생활복지장학금, 꿈지원장학금)",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-14",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155514,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155514/artclView.do",
+    "board_no": 16361,
+    "title": "[학생상담센터] 2026 겨울방학 비대면 심리상담 이용 안내",
+    "author_dept": "학생상담센터",
+    "posted_at": "2026-12-14",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155512,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155512/artclView.do",
+    "board_no": 16360,
+    "title": "[교수학습개발센터] 📢 2026-2학기 학습지원 프로그램 요구도 조사",
+    "author_dept": "교수학습개발센터",
+    "posted_at": "2026-12-14",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155510,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155510/artclView.do",
+    "board_no": 16359,
+    "title": "★추가모집(12.18)★[커뮤니케이션교육센터] 2026 동계방학 토익향상캠프 (반일반) 안",
+    "author_dept": "커뮤니케이션교육센터",
+    "posted_at": "2026-12-14",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155509,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155509/artclView.do",
+    "board_no": 16358,
+    "title": "2026년 TU 가치예산 공모 안내(~2026.12.24.)",
+    "author_dept": "기획예산팀",
+    "posted_at": "2026-12-14",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155507,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155507/artclView.do",
+    "board_no": 16357,
+    "title": "2026 겨울방학(동계방학) 계절학기 입주 생활관생 호실 신청 안내(12.14)",
+    "author_dept": "학생생활복지센터",
+    "posted_at": "2026-12-14",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-14T10:59:31.536Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155496,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155496/artclView.do",
     "board_no": 16355,
@@ -26,7 +238,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-11T10:23:26.382Z",
     "modified_at": null
   },
@@ -52,7 +264,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-11T10:23:26.382Z",
     "modified_at": null
   },
@@ -84,7 +296,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-11T10:23:26.382Z",
     "modified_at": null
   },
@@ -104,7 +316,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-11T10:23:26.382Z",
     "modified_at": null
   },
@@ -124,7 +336,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-11T10:23:26.382Z",
     "modified_at": null
   },
@@ -144,7 +356,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-11T10:23:26.382Z",
     "modified_at": null
   },
@@ -164,7 +376,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-11T10:23:26.382Z",
     "modified_at": null
   },
@@ -184,7 +396,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-11T10:23:26.382Z",
     "modified_at": null
   },
@@ -204,7 +416,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-11T10:23:26.382Z",
     "modified_at": null
   },
@@ -224,7 +436,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-10T20:11:07.552Z",
     "modified_at": null
   },
