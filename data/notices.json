@@ -1,5 +1,77 @@
 [
   {
+    "article_id": 155572,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155572/artclView.do",
+    "board_no": 16369,
+    "title": "[학사운영팀] 2026학년도 1학기 학습형 자격증 학점인정 신청 안내(12.21.~30.",
+    "author_dept": "학사운영팀_성적졸업",
+    "posted_at": "2026-12-15",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-15T08:31:13.497Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155570,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155570/artclView.do",
+    "board_no": 16368,
+    "title": "★2026-2학기 비교과마일리지(TIP POINT) 장학금 신청 안내 ★",
+    "author_dept": "교육기획팀",
+    "posted_at": "2026-12-15",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "장학",
+      "비교과"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        },
+        {
+          "category": "비교과",
+          "field": "title",
+          "keyword": "비교과"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-15T08:31:13.497Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155540,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155540/artclView.do",
+    "board_no": 16367,
+    "title": "[미래차공학교육혁신센터] 2027년 차량소프트웨어엔지니어링 전문가 시험 원서접수 재안내(졸",
+    "author_dept": "미래차공학교육혁신센터",
+    "posted_at": "2026-12-15",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-15T08:31:13.497Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155526,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155526/artclView.do",
     "board_no": 16366,
@@ -167,7 +239,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
@@ -187,7 +259,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
@@ -207,7 +279,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
