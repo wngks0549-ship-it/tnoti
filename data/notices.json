@@ -1,5 +1,71 @@
 [
   {
+    "article_id": 155595,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155595/artclView.do",
+    "board_no": 16379,
+    "title": "[학사운영팀] 2026학년도 전공자율선택제 최종 전공 선택 및 전공 배정 안내",
+    "author_dept": "학사운영팀_학적",
+    "posted_at": "2026-12-16",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T15:11:46.301Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155589,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155589/artclView.do",
+    "board_no": 16378,
+    "title": "[참가비 무료] 2026 실리콘밸리 테커(Techeer) 동계 소프트웨어 부트캠프 참가자",
+    "author_dept": "창업교육센",
+    "posted_at": "2026-12-16",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "창업"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "창업",
+          "field": "author_dept",
+          "keyword": "창업"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T15:11:46.301Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155586,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155586/artclView.do",
+    "board_no": 16377,
+    "title": "[안내/교수학습개발센터] 2026년 동계계절학기 GYROX(차세대 학습경험플랫폼) 사용 및",
+    "author_dept": "교수학습개발센터",
+    "posted_at": "2026-12-16",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T15:11:46.301Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155585,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155585/artclView.do",
     "board_no": 16376,
@@ -155,7 +221,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-15T08:31:13.497Z",
     "modified_at": null
   },
@@ -187,7 +253,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-15T08:31:13.497Z",
     "modified_at": null
   },
@@ -207,7 +273,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-15T08:31:13.497Z",
     "modified_at": null
   },
