@@ -1,5 +1,145 @@
 [
   {
+    "article_id": 155585,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155585/artclView.do",
+    "board_no": 16376,
+    "title": "생활관 세탁기 내부 소독 및 세척안내 (12.22 화)",
+    "author_dept": "생활관",
+    "posted_at": "2026-12-16",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T03:56:02.322Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155584,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155584/artclView.do",
+    "board_no": 16375,
+    "title": "[현장실습지원센터] 2027 상반기 KOTRA 해외무역관 현장실습 실습생 모집 안내",
+    "author_dept": "현장실습지원센터",
+    "posted_at": "2026-12-16",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T03:56:02.322Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155582,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155582/artclView.do",
+    "board_no": 16374,
+    "title": "2027학년도 1학기 휴·복학 신청 안내",
+    "author_dept": "학사운영팀_학적",
+    "posted_at": "2026-12-16",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T03:56:02.322Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155581,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155581/artclView.do",
+    "board_no": 16373,
+    "title": "[안전보건팀] 교내 소방시설 작동기능점검 안내(26.12.23. ~ 27.01.05.)",
+    "author_dept": "안전보건팀",
+    "posted_at": "2026-12-16",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T03:56:02.322Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155580,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155580/artclView.do",
+    "board_no": 16372,
+    "title": "[미래차공학교육혁신센터] 2026년도 겨울학기 미래자동차 현장실습 추가모집 안내",
+    "author_dept": "미래차공학교육혁신센",
+    "posted_at": "2026-12-16",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T03:56:02.322Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155578,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155578/artclView.do",
+    "board_no": 16371,
+    "title": "[미래대학] 융합전공 TUgather 디지털리터러시 부트캠프(빅데이터, 인공지능) 모집 안",
+    "author_dept": "미래대학 융합인재양성센터",
+    "posted_at": "2026-12-16",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T03:56:02.322Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155573,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155573/artclView.do",
+    "board_no": 16370,
+    "title": "[시설관리팀] 교내 CCTV 추가설치 및 의견수렴 안내",
+    "author_dept": "시설관리팀",
+    "posted_at": "2026-12-15",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-16T03:56:02.322Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155572,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155572/artclView.do",
     "board_no": 16369,
@@ -93,7 +233,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
@@ -113,7 +253,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
@@ -133,7 +273,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
@@ -153,7 +293,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
@@ -179,7 +319,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
@@ -199,7 +339,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
@@ -219,7 +359,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-14T10:59:31.536Z",
     "modified_at": null
   },
