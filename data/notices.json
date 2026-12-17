@@ -1,5 +1,51 @@
 [
   {
+    "article_id": 155621,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155621/artclView.do",
+    "board_no": 16381,
+    "title": "2027년 (재)협성문화재단 협성장학생 선발 안내",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-17",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-17T02:52:56.600Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155602,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155602/artclView.do",
+    "board_no": 16380,
+    "title": "[학생지원팀]교내 폐자전거 철거 및 임시보관 안내",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-17",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-17T02:52:56.600Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155595,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155595/artclView.do",
     "board_no": 16379,
@@ -181,7 +227,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-16T03:56:02.322Z",
     "modified_at": null
   },
@@ -201,7 +247,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-16T03:56:02.322Z",
     "modified_at": null
   },
