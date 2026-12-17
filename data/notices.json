@@ -1,5 +1,77 @@
 [
   {
+    "article_id": 155630,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155630/artclView.do",
+    "board_no": 16384,
+    "title": "[현대자동차 자율주행 챌린지 2027 참가자 모집 안내]",
+    "author_dept": "학생지원팀",
+    "posted_at": "2026-12-17",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-17T09:22:14.180Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155627,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155627/artclView.do",
+    "board_no": 16383,
+    "title": "[학사운영팀] 2027학년도 1학기 재입학 전형 시행 안내",
+    "author_dept": "학사운영팀_학적",
+    "posted_at": "2026-12-17",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-17T09:22:14.180Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155625,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155625/artclView.do",
+    "board_no": 16382,
+    "title": "[미래차공학교육혁신센터] 2026년도 겨울방학 국가근로장학생 모집 안내",
+    "author_dept": "미래차공학교육혁신센터",
+    "posted_at": "2026-12-17",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-17T09:22:14.180Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155621,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155621/artclView.do",
     "board_no": 16381,
@@ -167,7 +239,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-16T03:56:02.322Z",
     "modified_at": null
   },
@@ -187,7 +259,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-16T03:56:02.322Z",
     "modified_at": null
   },
@@ -207,7 +279,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-16T03:56:02.322Z",
     "modified_at": null
   },
