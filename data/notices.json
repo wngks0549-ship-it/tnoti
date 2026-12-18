@@ -1,5 +1,65 @@
 [
   {
+    "article_id": 155655,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155655/artclView.do",
+    "board_no": 16389,
+    "title": "2027년 제21기 지역특화청년무역전문가양성사업단(GTEP) 모집 #GTEP #gtep #",
+    "author_dept": "GTEP사업단",
+    "posted_at": "2026-12-18",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-18T08:54:39.215Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155647,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155647/artclView.do",
+    "board_no": 16388,
+    "title": "[학사운영팀] 2027학년도 1학기 전과(전공변경) 신청 안내",
+    "author_dept": "학사운영팀_학적",
+    "posted_at": "2026-12-18",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-18T08:54:39.215Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155645,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155645/artclView.do",
+    "board_no": 16387,
+    "title": "2027학년도 1학기 교과시간표 안내 및 수강신청 제도 변경",
+    "author_dept": "학사운영팀_수업",
+    "posted_at": "2026-12-18",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-18T08:54:39.215Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155641,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155641/artclView.do",
     "board_no": 16386,
@@ -185,7 +245,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-16T15:11:46.301Z",
     "modified_at": null
   },
@@ -211,7 +271,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-16T15:11:46.301Z",
     "modified_at": null
   },
@@ -231,7 +291,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-16T15:11:46.301Z",
     "modified_at": null
   },
