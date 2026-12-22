@@ -1,5 +1,117 @@
 [
   {
+    "article_id": 155739,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155739/artclView.do",
+    "board_no": 16403,
+    "title": "[미래차공학교육혁신센터] 2027 교내 교과목/진로 포트폴리오 경진대회 안내",
+    "author_dept": "미래차공학교육혁신센터",
+    "posted_at": "2026-12-22",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-22T08:34:07.088Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155734,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155734/artclView.do",
+    "board_no": 16402,
+    "title": "셔틀버스 시간표 (학기중, 방학중)",
+    "author_dept": "학생생활복지센터",
+    "posted_at": "2026-12-22",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-22T08:34:07.088Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155733,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155733/artclView.do",
+    "board_no": 16401,
+    "title": "생활관 해충 방역안내 (12.29 화)",
+    "author_dept": "생활관",
+    "posted_at": "2026-12-22",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-22T08:34:07.088Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155732,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155732/artclView.do",
+    "board_no": 16400,
+    "title": "생활관 소방시설 점검 안내 (12.28~12.30)",
+    "author_dept": "생활관",
+    "posted_at": "2026-12-22",
+    "deadline": "2026-12-30",
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-22T08:34:07.088Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155724,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155724/artclView.do",
+    "board_no": 16399,
+    "title": "[현장실습지원센터] '26년 동계방학 국가근로장학생 모집(~12. 31.)",
+    "author_dept": "현장실습지원센터",
+    "posted_at": "2026-12-22",
+    "deadline": "2026-12-31",
+    "status": "active",
+    "categories": [
+      "근로",
+      "장학"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": [
+        {
+          "category": "근로",
+          "field": "title",
+          "keyword": "근로"
+        },
+        {
+          "category": "장학",
+          "field": "title",
+          "keyword": "장학"
+        }
+      ]
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-22T08:34:07.088Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155718,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155718/artclView.do",
     "board_no": 16398,
@@ -127,7 +239,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-21T09:41:57.218Z",
     "modified_at": null
   },
@@ -147,7 +259,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-21T02:38:56.838Z",
     "modified_at": null
   },
@@ -167,7 +279,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-21T02:38:56.838Z",
     "modified_at": null
   },
@@ -193,7 +305,7 @@
         }
       ]
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-21T02:38:56.838Z",
     "modified_at": null
   },
@@ -213,7 +325,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-18T08:54:39.215Z",
     "modified_at": null
   },
