@@ -1,8 +1,48 @@
 [
   {
+    "article_id": 155767,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155767/artclView.do",
+    "board_no": 16408,
+    "title": "TIP 생활관 엘리베이터 이용 안내 (12.23~2.24)",
+    "author_dept": "생활관",
+    "posted_at": "2026-12-23",
+    "deadline": "2027-02-24",
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-23T15:35:24.088Z",
+    "modified_at": null
+  },
+  {
+    "article_id": 155766,
+    "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155766/artclView.do",
+    "board_no": 16407,
+    "title": "2026학년도 겨울방학 생활관 오리엔테이션 안내 (12.28 화)",
+    "author_dept": "생활관",
+    "posted_at": "2026-12-23",
+    "deadline": null,
+    "status": "active",
+    "categories": [
+      "기타"
+    ],
+    "classification": {
+      "method": "rule",
+      "matched_rules": []
+    },
+    "on_first_page": true,
+    "collected_at": "2026-12-23T15:35:24.088Z",
+    "modified_at": null
+  },
+  {
     "article_id": 155749,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155749/artclView.do",
-    "board_no": 16405,
+    "board_no": 16406,
     "title": "2027년 우양재단 마루·나래·다솜 신규 장학생 모집 안내",
     "author_dept": "학생지원팀",
     "posted_at": "2026-12-23",
@@ -28,7 +68,7 @@
   {
     "article_id": 155743,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155743/artclView.do",
-    "board_no": 16404,
+    "board_no": 16405,
     "title": "[[AI Co-Scientist Challenge Korea 2027(ASK 2027)]",
     "author_dept": "학생지원팀",
     "posted_at": "2026-12-23",
@@ -48,7 +88,7 @@
   {
     "article_id": 155739,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155739/artclView.do",
-    "board_no": 16403,
+    "board_no": 16404,
     "title": "[미래차공학교육혁신센터] 2027 교내 교과목/진로 포트폴리오 경진대회 안내",
     "author_dept": "미래차공학교육혁신센터",
     "posted_at": "2026-12-22",
@@ -68,7 +108,7 @@
   {
     "article_id": 155734,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155734/artclView.do",
-    "board_no": 16402,
+    "board_no": 16403,
     "title": "셔틀버스 시간표 (학기중, 방학중)",
     "author_dept": "학생생활복지센터",
     "posted_at": "2026-12-22",
@@ -88,7 +128,7 @@
   {
     "article_id": 155733,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155733/artclView.do",
-    "board_no": 16401,
+    "board_no": 16402,
     "title": "생활관 해충 방역안내 (12.29 화)",
     "author_dept": "생활관",
     "posted_at": "2026-12-22",
@@ -108,7 +148,7 @@
   {
     "article_id": 155732,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155732/artclView.do",
-    "board_no": 16400,
+    "board_no": 16401,
     "title": "생활관 소방시설 점검 안내 (12.28~12.30)",
     "author_dept": "생활관",
     "posted_at": "2026-12-22",
@@ -128,7 +168,7 @@
   {
     "article_id": 155724,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155724/artclView.do",
-    "board_no": 16399,
+    "board_no": 16400,
     "title": "[현장실습지원센터] '26년 동계방학 국가근로장학생 모집(~12. 31.)",
     "author_dept": "현장실습지원센터",
     "posted_at": "2026-12-22",
@@ -160,7 +200,7 @@
   {
     "article_id": 155718,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155718/artclView.do",
-    "board_no": 16398,
+    "board_no": 16399,
     "title": "[대학혁신지원사업] 2026 혁신인재장학생 선발 결과 안내",
     "author_dept": "대학혁신지원사업단",
     "posted_at": "2026-12-22",
@@ -199,7 +239,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-22T01:51:50.983Z",
     "modified_at": null
   },
@@ -219,7 +259,7 @@
       "method": "rule",
       "matched_rules": []
     },
-    "on_first_page": true,
+    "on_first_page": false,
     "collected_at": "2026-12-22T01:51:50.983Z",
     "modified_at": null
   },
