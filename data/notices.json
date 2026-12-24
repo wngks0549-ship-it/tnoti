@@ -23,11 +23,11 @@
     "article_id": 155766,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155766/artclView.do",
     "board_no": 16407,
-    "title": "2026학년도 겨울방학 생활관 오리엔테이션 안내 (12.28 화)",
+    "title": "2026학년도 겨울방학 생활관 오리엔테이션 안내 (12.29 화)",
     "author_dept": "생활관",
     "posted_at": "2026-12-23",
     "deadline": null,
-    "status": "active",
+    "status": "modified",
     "categories": [
       "기타"
     ],
@@ -37,7 +37,7 @@
     },
     "on_first_page": true,
     "collected_at": "2026-12-23T15:35:24.088Z",
-    "modified_at": null
+    "modified_at": "2026-12-24T01:13:43.797Z"
   },
   {
     "article_id": 155749,
@@ -169,11 +169,11 @@
     "article_id": 155724,
     "source_url": "https://tukorea.ac.kr/bbs/tukorea/1303/155724/artclView.do",
     "board_no": 16400,
-    "title": "[현장실습지원센터] '26년 동계방학 국가근로장학생 모집(~12. 31.)",
+    "title": "[현장실습지원센터] '26년 동계방학 국가근로장학생 모집(조기 마감)",
     "author_dept": "현장실습지원센터",
     "posted_at": "2026-12-22",
-    "deadline": "2026-12-31",
-    "status": "active",
+    "deadline": null,
+    "status": "modified",
     "categories": [
       "근로",
       "장학"
@@ -195,7 +195,7 @@
     },
     "on_first_page": true,
     "collected_at": "2026-12-22T08:34:07.088Z",
-    "modified_at": null
+    "modified_at": "2026-12-24T01:13:43.797Z"
   },
   {
     "article_id": 155718,
